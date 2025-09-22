@@ -4,6 +4,8 @@
 This repository contains the complete workflow for my MSc Data Science final year project on predictive maintenance using the MetroPT dataset.  
 The project integrates:
 
+
+- **Do take note, due to the large dataset, this code run through Google COLAB, and make use of GPU
 - **Experimentation** with multiple machine learning and deep learning models.  
 - **Result selection** where the best-performing models are identified.  
 - **Dashboard implementation** for visualizing sensor data, anomaly detection, and Remaining Useful Life (RUL) predictions.
